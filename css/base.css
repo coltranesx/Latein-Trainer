@@ -1,0 +1,102 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  padding: var(--padding-page);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: var(--font-body);
+  overflow-wrap: break-word;
+  -webkit-text-size-adjust: 100%;
+}
+
+#app {
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font: var(--font-title);
+}
+
+h2 {
+  font: var(--font-heading);
+}
+
+h3 {
+  font: var(--font-subheading);
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: var(--border-strong) solid var(--color-focus);
+  outline-offset: var(--border-strong);
+}
+
+/* Headings receive focus from the script only to guide screen readers. */
+h1:focus {
+  outline: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.muted {
+  color: var(--color-text-muted);
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

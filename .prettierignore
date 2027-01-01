@@ -1,0 +1,5 @@
+quellen/
+node_modules/
+package-lock.json
+tests/fixtures/
+*.md

@@ -1,0 +1,26 @@
+/* Dialog */
+.dialog {
+  width: min(100% - var(--space-5), var(--content-width));
+  max-height: calc(100dvh - var(--space-6));
+  padding: var(--padding-dialog);
+  overflow-y: auto;
+  border: var(--border) solid var(--color-border);
+  border-radius: var(--radius-l);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.dialog[open] {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.dialog::backdrop {
+  background: var(--color-backdrop);
+}
+
+.dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

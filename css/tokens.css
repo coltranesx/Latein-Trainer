@@ -1,0 +1,124 @@
+/* Single source of colours, spacing and text roles. Checked in tests/ui. */
+:root {
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  /* Inner spacing by kind of element: the only way to set "padding". */
+  --padding-page: var(--space-4);
+  --padding-card: var(--space-4);
+  --padding-card-row: var(--space-2) var(--space-4);
+  --padding-dialog: var(--space-5);
+  --padding-button: var(--space-2) var(--space-5);
+  --padding-button-text: var(--space-2);
+  --padding-link: 0 var(--space-2);
+  --padding-control: var(--space-2) var(--space-3);
+  --padding-field: var(--space-3);
+  --padding-feedback: var(--space-3) var(--space-4);
+  --padding-figure: var(--space-2);
+  --padding-line: var(--space-2) 0;
+  --padding-line-large: var(--space-3) 0;
+  --padding-cell: var(--space-1) var(--space-2);
+  --padding-bar: var(--space-3) 0 max(var(--space-3), env(safe-area-inset-bottom));
+
+  --radius-s: 0.5rem;
+  --radius-l: 1rem;
+  --radius-pill: 99rem;
+  --border: 1px;
+  --border-strong: 2px;
+  --touch: 2.75rem;
+  --content-width: 40rem;
+  --icon: 1.375rem;
+  --icon-stroke: 2;
+  --control-large: calc(var(--touch) + var(--space-3));
+  --card-width: 15rem;
+  --stat-width: 6.75rem;
+  --timer-height: 0.625rem;
+  --action-bar-height: 65dvh;
+
+  --disabled-opacity: 0.5;
+  --hover-brightness: 1.1;
+  --confetti-time: 3s;
+
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --text-s: 0.875rem;
+  --text-m: 1rem;
+  --text-l: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-word: clamp(1.75rem, 8vw, 2.5rem);
+  --weight-normal: 400;
+  --weight-medium: 600;
+  --weight-bold: 700;
+  --line: 1.5;
+  --line-tight: 1.25;
+
+  /* Text roles: the only way to set type. Use as "font: var(--font-heading)". */
+  --font-title: var(--weight-bold) var(--text-2xl) / var(--line-tight) var(--font);
+  --font-heading: var(--weight-bold) var(--text-l) / var(--line-tight) var(--font);
+  --font-subheading: var(--weight-bold) var(--text-m) / var(--line-tight) var(--font);
+  --font-card-title: var(--weight-bold) var(--text-l) / var(--line) var(--font);
+  --font-body: var(--weight-normal) var(--text-m) / var(--line) var(--font);
+  --font-strong: var(--weight-bold) var(--text-m) / var(--line) var(--font);
+  --font-action: var(--weight-medium) var(--text-m) / var(--line) var(--font);
+  --font-small: var(--weight-normal) var(--text-s) / var(--line) var(--font);
+  --font-small-strong: var(--weight-bold) var(--text-s) / var(--line) var(--font);
+  --font-display: var(--weight-bold) var(--text-xl) / var(--line) var(--font);
+  --font-word: var(--weight-bold) var(--text-word) / var(--line-tight) var(--font);
+  --font-score: var(--weight-bold) var(--text-word) / var(--line) var(--font);
+  --font-sentence: var(--weight-normal) var(--text-l) / var(--line) var(--font);
+  --font-input: var(--weight-normal) var(--text-xl) / var(--line) var(--font);
+}
+
+/* The themes also work on a part of the page, which then has to set its own background and color. */
+:root,
+[data-theme='light'] {
+  --color-bg: #f0f2f5;
+  --color-surface: #ffffff;
+  --color-surface-raised: #f4f6f8;
+  --color-border: #7b8794;
+  --color-border-soft: #d5dae0;
+  --color-text: #1f2d3d;
+  --color-text-muted: #556270;
+  --color-accent: #b3301f;
+  --color-primary: #1b6494;
+  --color-on-primary: #ffffff;
+  --color-option: #52616f;
+  --color-on-option: #ffffff;
+  --color-success: #1a7340;
+  --color-on-success: #ffffff;
+  --color-danger: #b3301f;
+  --color-on-danger: #ffffff;
+  --color-warning: #8a5300;
+  --color-focus: #1b6494;
+  --color-backdrop: rgb(0 0 0 / 65%);
+  --shadow-card: 0 4px 15px rgb(0 0 0 / 10%);
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --color-bg: #0b1120;
+  --color-surface: #1e293b;
+  --color-surface-raised: #0f172a;
+  --color-border: #7c8ca3;
+  --color-border-soft: #334155;
+  --color-text: #f8fafc;
+  --color-text-muted: #a9b6c8;
+  --color-accent: #f98b8b;
+  --color-primary: #7cc0ee;
+  --color-on-primary: #0b1120;
+  --color-option: #3a4a61;
+  --color-on-option: #f8fafc;
+  --color-success: #6fd699;
+  --color-on-success: #0b1120;
+  --color-danger: #f98b8b;
+  --color-on-danger: #0b1120;
+  --color-warning: #f2b55c;
+  --color-focus: #7cc0ee;
+  --color-backdrop: rgb(0 0 0 / 75%);
+  --shadow-card: 0 10px 30px rgb(0 0 0 / 50%);
+  color-scheme: dark;
+}

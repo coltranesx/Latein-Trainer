@@ -1,0 +1,7 @@
+# Yerel dosyalar
+quellen/
+
+.DS_Store
+Thumbs.db
+node_modules/
+*.bak

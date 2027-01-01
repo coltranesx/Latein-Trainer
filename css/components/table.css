@@ -1,0 +1,31 @@
+/* Tables */
+.tables {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--color-text);
+}
+
+.table caption {
+  padding-bottom: var(--space-2);
+  font: var(--font-strong);
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: var(--padding-cell);
+  border: var(--border) solid var(--color-border-soft);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.table th {
+  color: var(--color-text-muted);
+  font: var(--font-small-strong);
+}

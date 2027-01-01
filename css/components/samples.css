@@ -1,0 +1,41 @@
+/* Style sample page (#/stil) */
+.sample-frames {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-width)), 1fr));
+}
+
+.sample-frame {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  grid-template-columns: minmax(0, 1fr);
+  padding: var(--padding-figure);
+  border-radius: var(--radius-l);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.sample-color {
+  border-left: var(--control-large) solid var(--sample);
+  padding-left: var(--space-2);
+}
+
+.sample-text {
+  font: var(--sample);
+}
+
+.sample-padding {
+  border: var(--border) solid var(--color-border);
+  padding: var(--sample);
+  background: var(--color-border-soft);
+}
+
+.sample-padding span {
+  display: block;
+  background: var(--color-surface);
+}
+
+.sample-space {
+  border-bottom: var(--sample) solid var(--color-primary);
+}

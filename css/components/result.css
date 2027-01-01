@@ -1,0 +1,88 @@
+/* Result */
+.praise {
+  font: var(--font-display);
+}
+
+.final-score strong {
+  font: var(--font-score);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--stat-width)), 1fr));
+  gap: var(--space-2);
+}
+
+.stat {
+  padding: var(--padding-figure);
+  border-top: var(--space-1) solid var(--color-warning);
+  background: var(--color-surface-raised);
+}
+
+.stat--correct {
+  border-color: var(--color-success);
+}
+
+.stat--notKnown {
+  border-color: var(--color-danger);
+}
+
+.stat dt {
+  font: var(--font-small);
+}
+
+.stat dd {
+  font: var(--font-display);
+}
+
+.mistake {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--padding-line-large);
+  border-top: var(--border) solid var(--color-border-soft);
+}
+
+.mistake__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  overflow-wrap: anywhere;
+}
+
+/* Confetti */
+.confetti {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.confetti__piece {
+  position: absolute;
+  top: calc(-1 * var(--space-4));
+  left: var(--left);
+  width: var(--space-2);
+  height: var(--space-4);
+  background: var(--color-primary);
+  animation: confetti-fall var(--confetti-time) var(--delay) ease-in forwards;
+}
+
+.confetti__piece--success {
+  background: var(--color-success);
+}
+
+.confetti__piece--warning {
+  background: var(--color-warning);
+}
+
+.confetti__piece--accent {
+  background: var(--color-accent);
+}
+
+@keyframes confetti-fall {
+  to {
+    transform: translateY(110dvh) rotate(var(--turn));
+  }
+}

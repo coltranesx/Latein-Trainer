@@ -1,0 +1,67 @@
+/* Translation */
+.instruction {
+  font: var(--font-action);
+}
+
+.instructions {
+  text-align: center;
+}
+
+.sentence,
+.answer-row,
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.token,
+.word-card {
+  min-width: var(--touch);
+  max-width: 100%;
+  min-height: var(--touch);
+  padding: var(--padding-control);
+  border: var(--border) solid var(--color-border);
+  border-radius: var(--radius-s);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.token {
+  display: grid;
+  font: var(--font-sentence);
+}
+
+.token:disabled,
+.word-card:disabled {
+  cursor: default;
+}
+
+.token--solved {
+  border: var(--border-strong) solid var(--color-primary);
+}
+
+.token--wrong {
+  border: var(--border-strong) solid var(--color-danger);
+  color: var(--color-danger);
+}
+
+.token__role {
+  color: var(--color-primary);
+  font: var(--font-small-strong);
+}
+
+.answer-row {
+  align-items: center;
+  min-height: calc(var(--touch) + var(--space-5));
+  padding: var(--padding-field);
+  border: var(--border-strong) dashed var(--color-border);
+  border-radius: var(--radius-s);
+}
+
+.word-card--check {
+  border: var(--border-strong) solid var(--color-danger);
+}

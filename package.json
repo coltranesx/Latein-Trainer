@@ -1,0 +1,24 @@
+{
+  "name": "latein-trainer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Latein üben: Wortschatz, Grammatik, Formen und Übersetzung nach Lektionen",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "format": "prettier --write .",
+    "lint": "prettier --check . && eslint --max-warnings 0 .",
+    "types": "tsc --noEmit",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "check": "npm run lint && npm run types && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}

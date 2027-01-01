@@ -1,0 +1,169 @@
+/* Cards and panels */
+.cards {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-width)), 1fr));
+}
+
+.card,
+.panel {
+  border: var(--border) solid var(--color-border-soft);
+  border-radius: var(--radius-l);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-1);
+  height: 100%;
+  min-height: var(--touch);
+  padding: var(--padding-card);
+  color: inherit;
+  text-decoration: none;
+}
+
+.card:hover {
+  border-color: var(--color-primary);
+}
+
+.card__title {
+  font: var(--font-card-title);
+}
+
+.card--primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.panel {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  padding: var(--padding-card);
+}
+
+.panel > * {
+  max-width: 100%;
+}
+
+.panel > .cards,
+.panel > .details,
+.panel > .progress,
+.panel > .mistakes,
+.panel > .fieldset,
+.panel > .stats {
+  width: 100%;
+}
+
+.panel--center {
+  justify-items: center;
+  text-align: center;
+}
+
+.panel .card {
+  box-shadow: none;
+}
+
+.panel .card:not(.card--primary) {
+  background: var(--color-surface-raised);
+}
+
+.notice {
+  padding: var(--padding-field);
+  border: var(--border-strong) solid var(--color-warning);
+  border-radius: var(--radius-s);
+}
+
+.progress {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-1);
+}
+
+.progress progress {
+  width: 100%;
+  height: var(--space-2);
+  accent-color: var(--color-success);
+}
+
+.progress__label {
+  font: var(--font-small);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-text-muted);
+  font: var(--font-small);
+}
+
+.badge--secure {
+  color: var(--color-success);
+}
+
+.details {
+  width: 100%;
+}
+
+.details summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch);
+  color: var(--color-primary);
+  font: var(--font-action);
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.details summary::before {
+  content: '+';
+  width: var(--space-5);
+}
+
+.details[open] summary::before {
+  content: '-';
+}
+
+.words__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--space-3);
+  padding: var(--padding-line);
+  border-top: var(--border) solid var(--color-border-soft);
+}
+
+.rules {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+  list-style: disc;
+}
+
+/* Compact list of lessons */
+.rows {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.card--row {
+  gap: 0;
+  padding: var(--padding-card-row);
+}
+
+.card--row .card__title {
+  font: var(--font-strong);
+}
+
+/* Glossary */
+.term {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-1);
+}

@@ -1,0 +1,85 @@
+/** @type {import('../../js/core/types.js').AuthoredItem[]} */
+export const ablativBedeutung = [
+  {
+    id: 'abl6-9',
+    frage: 'Welche Übersetzung passt?',
+    la: 'Frater sororem carmine placat.',
+    richtig: 'Der Bruder beruhigt die Schwester mit einem Lied.',
+    falsch: ['Der Bruder beruhigt die Schwester ohne Lied.', 'Die Schwester beruhigt den Bruder mit einem Lied.', 'Der Bruder hört das Lied der Schwester.'],
+    erklaerung: 'carmine antwortet auf die Frage Womit?',
+  },
+  {
+    id: 'abl6-2',
+    frage: 'Welche Übersetzung passt?',
+    la: 'Pater filium dolore liberat.',
+    richtig: 'Der Vater befreit den Sohn vom Schmerz.',
+    falsch: ['Der Sohn befreit den Vater vom Schmerz.', 'Der Vater fürchtet den Schmerz des Sohnes.', 'Der Vater und der Sohn haben Schmerzen.'],
+    erklaerung: 'Bei liberare steht im Ablativ, wovon jemand befreit wird.',
+  },
+  {
+    id: 'abl6-3',
+    frage: 'Welche Übersetzung passt?',
+    la: 'Mensa cibis abundat.',
+    richtig: 'Der Tisch ist reich an Speisen.',
+    falsch: ['Auf dem Tisch fehlen die Speisen.', 'Der Tisch ist frei von Speisen.', 'Die Speisen liegen unter dem Tisch.'],
+    erklaerung: 'Bei abundare steht im Ablativ, woran etwas reich ist.',
+  },
+  {
+    id: 'abl6-4',
+    frage: 'Welche Übersetzung passt?',
+    la: 'Pugna periculis non vacat.',
+    richtig: 'Der Kampf ist nicht frei von Gefahren.',
+    falsch: ['Der Kampf ist frei von Gefahren.', 'Die Gefahren des Kampfes sind nicht groß.', 'Ohne Kampf gibt es keine Gefahren.'],
+    erklaerung: 'Bei vacare steht im Ablativ, wovon etwas frei ist.',
+  },
+  {
+    id: 'abl6-5',
+    frage: 'Welche Übersetzung passt?',
+    la: 'Liberi spectaculo gaudent.',
+    richtig: 'Die Kinder freuen sich über das Schauspiel.',
+    falsch: ['Die Kinder freuen sich nicht über das Schauspiel.', 'Das Schauspiel der Kinder macht Freude.', 'Die Kinder gehen nach dem Schauspiel.'],
+    erklaerung: 'Bei gaudere steht im Ablativ, worüber man sich freut.',
+  },
+  {
+    id: 'abl6-10',
+    frage: 'Welche Übersetzung passt?',
+    la: 'Hospes dolore laborat.',
+    richtig: 'Der Gast leidet an Schmerzen.',
+    falsch: ['Der Gast arbeitet ohne Schmerzen.', 'Der Gast ist frei von Schmerzen.', 'Der Gast fürchtet die Schmerzen.'],
+    erklaerung: 'laborare heißt mit Ablativ oft leiden an. Im Deutschen sagt man hier meist Schmerzen (Plural).',
+  },
+];
+
+/** @type {import('../../js/core/types.js').AuthoredItem[]} */
+export const ablativFormen = [
+  {
+    id: 'abl6-6',
+    frage: 'Ergänze den Ablativ ohne Präposition.',
+    la: 'Filia ___ gaudet.',
+    de: 'Die Tochter freut sich über den Brief. (epistula, Sg.)',
+    richtig: 'epistula',
+    falsch: ['epistulam', 'epistulae', 'epistulas'],
+    lateinisch: true,
+    erklaerung: 'Worüber freut sie sich? Ablativ: epistula. Mit Längenstrich: epistulā.',
+  },
+  {
+    id: 'abl6-7',
+    frage: 'Ergänze den Ablativ ohne Präposition.',
+    la: 'Gladiator ___ vincit.',
+    de: 'Der Gladiator siegt mit dem Schwert. (gladius, Sg.)',
+    richtig: 'gladio',
+    falsch: ['gladium', 'gladii', 'gladius'],
+    lateinisch: true,
+    erklaerung: 'Womit siegt er? Ablativ: gladio.',
+  },
+  {
+    id: 'abl6-8',
+    frage: 'Ergänze den Ablativ ohne Präposition.',
+    la: 'Cives theatrum ___ complent.',
+    de: 'Die Bürger füllen das Theater mit Geschrei. (clamor, Sg.)',
+    richtig: 'clamore',
+    falsch: ['clamorem', 'clamoris', 'clamori'],
+    lateinisch: true,
+    erklaerung: 'Womit füllen sie das Theater? Ablativ: clamore.',
+  },
+];

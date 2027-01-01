@@ -1,0 +1,176 @@
+/* Round */
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font: var(--font-strong);
+}
+
+.timer {
+  height: var(--timer-height);
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--color-border-soft);
+}
+
+.timer__fill {
+  height: 100%;
+  background: var(--color-success);
+  transform: scaleX(var(--remaining, 1));
+  transform-origin: left;
+}
+
+.timer__fill--urgent {
+  background: var(--color-danger);
+}
+
+.question {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--padding-card);
+  border-radius: var(--radius-l);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.question__title {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-2);
+  font: var(--font-heading);
+}
+
+.question__word {
+  color: var(--color-accent);
+  font: var(--font-word);
+}
+
+.options {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-width)), 1fr));
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--control-large);
+  padding: var(--padding-field);
+  border: var(--border-strong) solid transparent;
+  border-radius: var(--radius-s);
+  background: var(--color-option);
+  color: var(--color-on-option);
+  font: var(--font-action);
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.option__label {
+  flex: 1;
+  min-width: 0;
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.option--correct {
+  background: var(--color-success);
+  color: var(--color-on-success);
+}
+
+.option--wrong {
+  background: var(--color-danger);
+  color: var(--color-on-danger);
+}
+
+.feedback {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--padding-feedback);
+  border-left: var(--space-1) solid var(--color-warning);
+  border-radius: var(--radius-s);
+  background: var(--color-surface);
+}
+
+.feedback--correct,
+.feedback--partial {
+  border-color: var(--color-success);
+}
+
+.feedback--wrong,
+.feedback--unknown,
+.feedback--timeout {
+  border-color: var(--color-danger);
+}
+
+.feedback__title {
+  display: flex;
+  overflow-wrap: anywhere;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.feedback__title {
+  font: var(--font-strong);
+}
+
+/* Explanation and "next" stay in view; a long explanation scrolls inside the bar. */
+.action-bar {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  gap: var(--space-2);
+  grid-template-rows: minmax(0, 1fr) auto;
+  max-height: var(--action-bar-height);
+  padding: var(--padding-bar);
+  background: var(--color-bg);
+}
+
+.action-bar__status {
+  overflow-y: auto;
+}
+
+.action-bar__buttons {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-2);
+}
+
+/* Answers without options */
+.recall {
+  justify-items: center;
+  text-align: center;
+}
+
+.recall__answer {
+  font: var(--font-display);
+}
+
+.typed__input {
+  width: 100%;
+  min-height: var(--control-large);
+  padding: var(--padding-field);
+  border: var(--border-strong) solid var(--color-border);
+  border-radius: var(--radius-s);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: var(--font-input);
+  text-align: center;
+}
+
+.typed__input--correct {
+  border-color: var(--color-success);
+}
+
+.typed__input--wrong {
+  border-color: var(--color-danger);
+}
